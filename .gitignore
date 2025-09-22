@@ -1,0 +1,6 @@
+.venv/
+.lock
+.BAAI
+.logs
+*.log
+*.temp
