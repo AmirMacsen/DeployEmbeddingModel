@@ -41,7 +41,6 @@ device = "cuda" if torch.cuda.is_available() else "cpu"
 model.to(device)
 model.eval()
 
-
 async def async_compute_embeddings(texts: List[str]):
     """
     异步计算文本列表的句子嵌入
